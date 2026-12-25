@@ -1,0 +1,9 @@
+湖南工商大学北校区 · 建筑漫游
+精修模型由校园项目 Blender 场景转换，保留 22 个观察位置。实时浏览使用轻量植被与简化材质。高清渲染为静态图片。建筑按实拍与既有模型复原，具体尺寸和部分室内陈设为估算。
+渲染库 Three.js r181，MIT 许可见 ../three/LICENSE。
+天空及植被素材来自 Poly Haven，CC0。
+https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky
+https://polyhaven.com/a/tree_small_02
+https://polyhaven.com/a/shrub_02
+校徽来自校园项目。
+

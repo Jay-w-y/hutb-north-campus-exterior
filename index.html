@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#112b29">
-<link rel="icon" href="./arch/seal.jpg"><title>湖南工商大学北校区 · 建筑漫游</title>
+<link rel="icon" href="./arch/seal.jpg"><title>湖南工商大学北校区 · 建筑实景漫游</title>
 <meta name="description" content="漫游湖南工商大学北校区，穿过天井、图书馆与中心花园，走进铭德苑。">
 <link rel="preload" href="./arch/images/full.webp" as="image">
-<link rel="stylesheet" href="./arch/view.css">
+<link rel="stylesheet" href="./arch/view.css?r=3">
 <script type="importmap">{"imports":{"three":"./three/build/three.module.js"}}</script>
 </head>
 <body>
@@ -15,7 +15,7 @@
 <img id="still" src="./arch/images/full.webp" alt="中心花园高清渲染图">
 <header>
 <div class="brand"><img src="./arch/seal.jpg" width="45" height="45" alt=""><div><strong>湖南工商大学</strong><small>北校区　/　建筑漫游</small></div></div>
-<nav><button id="mode" disabled>正在加载三维</button><a href="./play.html">西门出发 · 游戏 ↗</a><button id="help" aria-label="操作说明" title="操作说明">?</button><button id="expand" aria-label="全屏" title="全屏">⛶</button></nav>
+<nav><button id="mode" disabled>正在加载三维</button><button id="climateBtn">午后 · 晴天</button><a id="walkGame" href="./play.html">在这里游玩 ↗</a><button id="help" aria-label="操作说明" title="操作说明">?</button><button id="expand" aria-label="全屏" title="全屏">⛶</button></nav>
 </header>
 <div id="status" role="status">正在载入校园模型…</div>
 <div id="guide"><div id="cap"><span id="count">01　/　22</span> <span id="kind">高清渲染</span></div><h1 id="name">中心花园</h1>
@@ -23,12 +23,14 @@
 <div id="hint">拖动环顾　·　W A S D 移动　·　Q E 升降　·　H 隐藏界面</div>
 <div id="pad"><button data-key="KeyW">↑</button><button data-key="KeyA">←</button><button data-key="KeyS">↓</button><button data-key="KeyD">→</button><button data-key="KeyE">＋</button><button data-key="KeyQ">−</button></div>
 <button id="reveal" aria-label="显示界面">☷</button>
+<dialog id="climate"><div class="bar"><h2>光照与天气</h2><button class="close" aria-label="关闭">×</button></div>
+<h3>时段</h3><div id="period"></div><h3>天气</h3><div id="weather"></div>
+<label><input type="checkbox" id="auto"> 自动轮换时段与天气</label></dialog>
 <dialog id="gallery"><div class="bar"><h2>北校区机位</h2><button class="close" aria-label="关闭">×</button></div><div id="shots"></div></dialog>
 <dialog id="tips"><div class="bar"><h2>探索校园</h2><button class="close" aria-label="关闭">×</button></div>
 <p><b>建筑漫游</b>　自由相机可穿过墙体。拖动画面改变视角，滚轮前进或后退，按 WASD 移动，Q / E 下降或上升，按住 Shift 加速。触屏使用方向键。</p>
 <p><b>切换机位</b>　按左右方向键切换，R 回到当前机位，H 隐藏或显示界面。高清渲染模式展示同一位置的静态效果图。</p>
-<p><b>校园游戏</b>　<a href="./play.html">从西门开始原版游戏 ↗</a>　<a href="https://jay-w-y.github.io/hutb-north-campus-roam/">手机轻量版 ↗</a></p>
+<p><b>校园游戏</b>　<a href="./play.html">从西门开始游戏 ↗</a>　<a href="https://jay-w-y.github.io/hutb-north-campus-roam/">手机轻量版 ↗</a></p>
 <small>建筑按实拍与原有地图复原，部分尺寸、室内陈设和植被为示意。远景与植被经过简化。<a href="./arch/credits.txt" target="_blank">素材说明</a></small></dialog>
-<script type="module" src="./arch/view.js"></script>
+<script type="module" src="./arch/view.js?r=3"></script>
 </body></html>
-

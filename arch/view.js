@@ -74,7 +74,7 @@ const suns=[[-68,45,40],[-75,20,13],[-40,55,32],[65,24,34]]
 const hours=['午后','日落','夜晚','清晨'],fronts=['晴天','小雨','多云','薄雾','飘雪','大雨','大风','雷雨']
 function updateLink(){
  const loc=views[idx].key
- $('walkGame').href='./play.html?campus='+loc+'&period='+clock+'&weather='+weather
+ $('walkGame').href='./play.html?v=north27&campus='+loc+'&period='+clock+'&weather='+weather
 }
 function refresh(){
  if(!campus)return
